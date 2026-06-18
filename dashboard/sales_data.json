@@ -1,0 +1,598 @@
+{
+  "kpis": {
+    "total_revenue": "2297200.86",
+    "total_orders": 5009,
+    "total_customers": 793,
+    "total_profit": "286397.02",
+    "avg_order_value": "458.61",
+    "profit_margin": "12.47"
+  },
+  "monthly_trend": [
+    {
+      "month": "2014-01",
+      "revenue": "14236.90",
+      "profit": "2450.19",
+      "orders": 32
+    },
+    {
+      "month": "2014-02",
+      "revenue": "4519.89",
+      "profit": "862.31",
+      "orders": 28
+    },
+    {
+      "month": "2014-03",
+      "revenue": "55691.01",
+      "profit": "498.73",
+      "orders": 71
+    },
+    {
+      "month": "2014-04",
+      "revenue": "28295.35",
+      "profit": "3488.84",
+      "orders": 66
+    },
+    {
+      "month": "2014-05",
+      "revenue": "23648.29",
+      "profit": "2738.71",
+      "orders": 69
+    },
+    {
+      "month": "2014-06",
+      "revenue": "34595.13",
+      "profit": "4976.52",
+      "orders": 66
+    },
+    {
+      "month": "2014-07",
+      "revenue": "33946.39",
+      "profit": "-841.48",
+      "orders": 65
+    },
+    {
+      "month": "2014-08",
+      "revenue": "27909.47",
+      "profit": "5318.11",
+      "orders": 72
+    },
+    {
+      "month": "2014-09",
+      "revenue": "81777.35",
+      "profit": "8328.10",
+      "orders": 130
+    },
+    {
+      "month": "2014-10",
+      "revenue": "31453.39",
+      "profit": "3448.26",
+      "orders": 78
+    },
+    {
+      "month": "2014-11",
+      "revenue": "78628.72",
+      "profit": "9292.13",
+      "orders": 151
+    },
+    {
+      "month": "2014-12",
+      "revenue": "69545.62",
+      "profit": "8983.57",
+      "orders": 141
+    },
+    {
+      "month": "2015-01",
+      "revenue": "18174.08",
+      "profit": "-3281.01",
+      "orders": 29
+    },
+    {
+      "month": "2015-02",
+      "revenue": "11951.41",
+      "profit": "2813.85",
+      "orders": 36
+    },
+    {
+      "month": "2015-03",
+      "revenue": "38726.25",
+      "profit": "9732.10",
+      "orders": 79
+    },
+    {
+      "month": "2015-04",
+      "revenue": "34195.21",
+      "profit": "4187.50",
+      "orders": 72
+    },
+    {
+      "month": "2015-05",
+      "revenue": "30131.69",
+      "profit": "4667.87",
+      "orders": 74
+    },
+    {
+      "month": "2015-06",
+      "revenue": "24797.29",
+      "profit": "3335.56",
+      "orders": 68
+    },
+    {
+      "month": "2015-07",
+      "revenue": "28765.33",
+      "profit": "3288.65",
+      "orders": 66
+    },
+    {
+      "month": "2015-08",
+      "revenue": "36898.33",
+      "profit": "5355.81",
+      "orders": 68
+    },
+    {
+      "month": "2015-09",
+      "revenue": "64595.92",
+      "profit": "8209.16",
+      "orders": 140
+    },
+    {
+      "month": "2015-10",
+      "revenue": "31404.92",
+      "profit": "2817.37",
+      "orders": 87
+    },
+    {
+      "month": "2015-11",
+      "revenue": "75972.56",
+      "profit": "12474.79",
+      "orders": 158
+    },
+    {
+      "month": "2015-12",
+      "revenue": "74919.52",
+      "profit": "8016.97",
+      "orders": 161
+    },
+    {
+      "month": "2016-01",
+      "revenue": "18542.49",
+      "profit": "2824.82",
+      "orders": 48
+    },
+    {
+      "month": "2016-02",
+      "revenue": "22978.82",
+      "profit": "5004.58",
+      "orders": 45
+    },
+    {
+      "month": "2016-03",
+      "revenue": "51715.88",
+      "profit": "3611.97",
+      "orders": 86
+    },
+    {
+      "month": "2016-04",
+      "revenue": "38750.04",
+      "profit": "2977.81",
+      "orders": 89
+    },
+    {
+      "month": "2016-05",
+      "revenue": "56987.73",
+      "profit": "8662.15",
+      "orders": 108
+    },
+    {
+      "month": "2016-06",
+      "revenue": "40344.53",
+      "profit": "4750.38",
+      "orders": 97
+    },
+    {
+      "month": "2016-07",
+      "revenue": "39261.96",
+      "profit": "4432.88",
+      "orders": 96
+    },
+    {
+      "month": "2016-08",
+      "revenue": "31115.37",
+      "profit": "2062.07",
+      "orders": 90
+    },
+    {
+      "month": "2016-09",
+      "revenue": "73410.02",
+      "profit": "9328.66",
+      "orders": 192
+    },
+    {
+      "month": "2016-10",
+      "revenue": "59687.75",
+      "profit": "16243.14",
+      "orders": 105
+    },
+    {
+      "month": "2016-11",
+      "revenue": "79411.97",
+      "profit": "4011.41",
+      "orders": 183
+    },
+    {
+      "month": "2016-12",
+      "revenue": "96999.04",
+      "profit": "17885.31",
+      "orders": 176
+    },
+    {
+      "month": "2017-01",
+      "revenue": "43971.37",
+      "profit": "7140.44",
+      "orders": 69
+    },
+    {
+      "month": "2017-02",
+      "revenue": "20301.13",
+      "profit": "1613.87",
+      "orders": 53
+    },
+    {
+      "month": "2017-03",
+      "revenue": "58872.35",
+      "profit": "14751.89",
+      "orders": 118
+    },
+    {
+      "month": "2017-04",
+      "revenue": "36521.54",
+      "profit": "933.29",
+      "orders": 116
+    },
+    {
+      "month": "2017-05",
+      "revenue": "44261.11",
+      "profit": "6342.58",
+      "orders": 118
+    },
+    {
+      "month": "2017-06",
+      "revenue": "52981.73",
+      "profit": "8223.34",
+      "orders": 133
+    },
+    {
+      "month": "2017-07",
+      "revenue": "45264.42",
+      "profit": "6952.62",
+      "orders": 111
+    },
+    {
+      "month": "2017-08",
+      "revenue": "63120.89",
+      "profit": "9040.96",
+      "orders": 111
+    },
+    {
+      "month": "2017-09",
+      "revenue": "87866.65",
+      "profit": "10991.56",
+      "orders": 226
+    },
+    {
+      "month": "2017-10",
+      "revenue": "77776.92",
+      "profit": "9275.28",
+      "orders": 147
+    },
+    {
+      "month": "2017-11",
+      "revenue": "118447.83",
+      "profit": "9690.10",
+      "orders": 261
+    },
+    {
+      "month": "2017-12",
+      "revenue": "83829.32",
+      "profit": "8483.35",
+      "orders": 224
+    }
+  ],
+  "category_sales": [
+    {
+      "category": "Technology",
+      "revenue": "836154.03",
+      "profit": "145454.95",
+      "orders": 1544
+    },
+    {
+      "category": "Furniture",
+      "revenue": "741999.80",
+      "profit": "18451.27",
+      "orders": 1764
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": "719047.03",
+      "profit": "122490.80",
+      "orders": 3742
+    }
+  ],
+  "subcategory_sales": [
+    {
+      "sub_category": "Phones",
+      "revenue": "330007.05",
+      "profit": "44515.73"
+    },
+    {
+      "sub_category": "Chairs",
+      "revenue": "328449.10",
+      "profit": "26590.17"
+    },
+    {
+      "sub_category": "Storage",
+      "revenue": "223843.61",
+      "profit": "21278.83"
+    },
+    {
+      "sub_category": "Tables",
+      "revenue": "206965.53",
+      "profit": "-17725.48"
+    },
+    {
+      "sub_category": "Binders",
+      "revenue": "203412.73",
+      "profit": "30221.76"
+    },
+    {
+      "sub_category": "Machines",
+      "revenue": "189238.63",
+      "profit": "3384.76"
+    },
+    {
+      "sub_category": "Accessories",
+      "revenue": "167380.32",
+      "profit": "41936.64"
+    },
+    {
+      "sub_category": "Copiers",
+      "revenue": "149528.03",
+      "profit": "55617.82"
+    },
+    {
+      "sub_category": "Bookcases",
+      "revenue": "114880.00",
+      "profit": "-3472.56"
+    },
+    {
+      "sub_category": "Appliances",
+      "revenue": "107532.16",
+      "profit": "18138.01"
+    }
+  ],
+  "top_products": [
+    {
+      "product_name": "Canon imageCLASS 2200 Advanced Copier",
+      "revenue": "61599.82",
+      "units_sold": "20"
+    },
+    {
+      "product_name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "revenue": "27453.38",
+      "units_sold": "31"
+    },
+    {
+      "product_name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "revenue": "22638.48",
+      "units_sold": "6"
+    },
+    {
+      "product_name": "HON 5400 Series Task Chairs for Big and Tall",
+      "revenue": "21870.58",
+      "units_sold": "39"
+    },
+    {
+      "product_name": "GBC DocuBind TL300 Electric Binding System",
+      "revenue": "19823.48",
+      "units_sold": "37"
+    },
+    {
+      "product_name": "GBC Ibimaster 500 Manual ProClick Binding System",
+      "revenue": "19024.50",
+      "units_sold": "48"
+    },
+    {
+      "product_name": "Hewlett Packard LaserJet 3310 Copier",
+      "revenue": "18839.69",
+      "units_sold": "38"
+    },
+    {
+      "product_name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+      "revenue": "18374.90",
+      "units_sold": "12"
+    },
+    {
+      "product_name": "GBC DocuBind P400 Electric Binding System",
+      "revenue": "17965.07",
+      "units_sold": "27"
+    },
+    {
+      "product_name": "High Speed Automatic Electric Letter Opener",
+      "revenue": "17030.31",
+      "units_sold": "11"
+    }
+  ],
+  "region_sales": [
+    {
+      "region": "West",
+      "revenue": "725457.82",
+      "profit": "108418.45",
+      "customers": 686
+    },
+    {
+      "region": "East",
+      "revenue": "678781.24",
+      "profit": "91522.78",
+      "customers": 674
+    },
+    {
+      "region": "Central",
+      "revenue": "501239.89",
+      "profit": "39706.36",
+      "customers": 629
+    },
+    {
+      "region": "South",
+      "revenue": "391721.91",
+      "profit": "46749.43",
+      "customers": 512
+    }
+  ],
+  "segment_sales": [
+    {
+      "segment": "Consumer",
+      "revenue": "1161401.35",
+      "customers": 409,
+      "avg_order": "223.73"
+    },
+    {
+      "segment": "Corporate",
+      "revenue": "706146.37",
+      "customers": 236,
+      "avg_order": "233.82"
+    },
+    {
+      "segment": "Home Office",
+      "revenue": "429653.15",
+      "customers": 148,
+      "avg_order": "240.97"
+    }
+  ],
+  "ship_analysis": [
+    {
+      "ship_mode": "Standard Class",
+      "orders": 2994,
+      "avg_days": "5.0",
+      "revenue": "1358215.74"
+    },
+    {
+      "ship_mode": "Second Class",
+      "orders": 964,
+      "avg_days": "3.2",
+      "revenue": "459193.57"
+    },
+    {
+      "ship_mode": "First Class",
+      "orders": 787,
+      "avg_days": "2.2",
+      "revenue": "351428.42"
+    },
+    {
+      "ship_mode": "Same Day",
+      "orders": 264,
+      "avg_days": "0.0",
+      "revenue": "128363.13"
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_name": "Sean Miller",
+      "customer_id": "SM-20320",
+      "segment": "Home Office",
+      "total_spent": "25043.05",
+      "total_orders": 5
+    },
+    {
+      "customer_name": "Tamara Chand",
+      "customer_id": "TC-20980",
+      "segment": "Corporate",
+      "total_spent": "19052.22",
+      "total_orders": 5
+    },
+    {
+      "customer_name": "Raymond Buch",
+      "customer_id": "RB-19360",
+      "segment": "Consumer",
+      "total_spent": "15117.34",
+      "total_orders": 6
+    },
+    {
+      "customer_name": "Tom Ashbrook",
+      "customer_id": "TA-21385",
+      "segment": "Home Office",
+      "total_spent": "14595.62",
+      "total_orders": 4
+    },
+    {
+      "customer_name": "Adrian Barton",
+      "customer_id": "AB-10105",
+      "segment": "Consumer",
+      "total_spent": "14473.57",
+      "total_orders": 10
+    },
+    {
+      "customer_name": "Ken Lonsdale",
+      "customer_id": "KL-16645",
+      "segment": "Consumer",
+      "total_spent": "14175.23",
+      "total_orders": 12
+    },
+    {
+      "customer_name": "Sanjit Chand",
+      "customer_id": "SC-20095",
+      "segment": "Consumer",
+      "total_spent": "14142.33",
+      "total_orders": 9
+    },
+    {
+      "customer_name": "Hunter Lopez",
+      "customer_id": "HL-15040",
+      "segment": "Consumer",
+      "total_spent": "12873.30",
+      "total_orders": 6
+    },
+    {
+      "customer_name": "Sanjit Engle",
+      "customer_id": "SE-20110",
+      "segment": "Consumer",
+      "total_spent": "12209.44",
+      "total_orders": 11
+    },
+    {
+      "customer_name": "Christopher Conant",
+      "customer_id": "CC-12370",
+      "segment": "Consumer",
+      "total_spent": "12129.07",
+      "total_orders": 5
+    }
+  ],
+  "yearly_stats": [
+    {
+      "year": 2014,
+      "revenue": "484247.50",
+      "profit": "49543.97",
+      "orders": 969,
+      "customers": 595
+    },
+    {
+      "year": 2015,
+      "revenue": "470532.51",
+      "profit": "61618.60",
+      "orders": 1038,
+      "customers": 573
+    },
+    {
+      "year": 2016,
+      "revenue": "609205.60",
+      "profit": "81795.17",
+      "orders": 1315,
+      "customers": 638
+    },
+    {
+      "year": 2017,
+      "revenue": "733215.26",
+      "profit": "93439.27",
+      "orders": 1687,
+      "customers": 693
+    }
+  ]
+}
